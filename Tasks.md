@@ -1,0 +1,27 @@
+### Completed Tasks
+ * No more Eclipse
+ * Hello Docker (api + mongo + meteor)
+ * Imported meteor code into new instance
+ * Fixed missing imports
+ * Fixed installation guide for old version (with Eclipse)
+ * Removed unused fonts
+ * Improved Schema documentation
+ * Removed unused html template for old homepage
+ * Meta tags for <noscript> browsers
+ * Meta tags for open-graph (sharing)
+ * Removed unused images
+ * Implemented `/validate` endpoint
+ * Validation with visual feedback on line
+ * .env file for production/deploy
+ * configurable API endpoint from .env file
+ * removed old challangeMode files and functions
+ * removed deprecated css classes
+ * syntax highlighting for `//SECRET`
+ * configured linter
+ * configured (untested) continuous integration with Cricle-CI requires repo owner to allow access of app to repo
+ * copy to clipboard with correct number of buttons
+ * copy to clipboard is working
+ * 
+ * 
+ * 
+ * 

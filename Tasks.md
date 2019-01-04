@@ -27,8 +27,7 @@
  * The number of fetched instances is configurable in meteor.
  * Instances are fetched all at once and become available in the clientside without need of further requests.
  * A performance issue was detected (but not fixed) with the library Cytoscape. The page gets slower and slower as new instances are rendered. There might be held references to old graphs preventing the gc from cleaning the old instances.
- * 
- * 
+ * Although not fixed, we found a bug derived from the fact that the service uses cache (and is therefore not state-less) that means that there can be no projection on shared instances (because the instance is statically saved and the cache is session specific)
  * 
  * 
  * 

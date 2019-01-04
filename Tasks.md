@@ -32,7 +32,7 @@
  * Although not fixed, we found a bug derived from the fact that the service uses cache (and is therefore not state-less) that means that there can be no projection on shared instances (because the instance is statically saved and the cache is session specific)
  * if the number of instances is smaller than the default, the buttons will handle it
  * it is now possible to run a single command (confirmar com Daniel que não era antes)
- * 
+ * optional update: links do not disappear on model code change, this can be changed back by uncommenting line 42 of EditorInializer (TODO: insert permalink)
  * 
 
 

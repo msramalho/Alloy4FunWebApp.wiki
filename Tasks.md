@@ -24,7 +24,8 @@
  * Service had to iterate all previous instances to reach the desired one, thus no efficiency consequence comes from the new way of extracting and sending in response other than small increase in data transferred
  * configured tests for client as well with chromedriver (only server tests before)
  * found bug in command processing during execution
- * 
+ * The number of fetched instances is configurable in meteor.
+ * Instances are fetched all at once and become available in the clientside without need of further requests.
  * 
  * 
  * 

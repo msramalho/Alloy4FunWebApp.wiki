@@ -33,3 +33,8 @@
  * 
  * 
  * 
+
+
+## Future improvements
+ * run and checks both say "Counter-example found" when run should only be "instance found"
+ * 

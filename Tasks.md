@@ -21,7 +21,7 @@
  * configured (untested) continuous integration with Cricle-CI requires repo owner to allow access of app to repo
  * copy to clipboard with correct number of buttons
  * copy to clipboard is working
- * Service had to iterate all previous instances to reach the desired one, thus no efficiency consequence comes from the new way of extracting and sending in reponse other than small increase in data transferred
+ * Service had to iterate all previous instances to reach the desired one, thus no efficiency consequence comes from the new way of extracting and sending in response other than small increase in data transferred
  * configured tests for client as well with chromedriver (only server tests before)
  * found bug in command processing during execution
  * 

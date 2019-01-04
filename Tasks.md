@@ -15,7 +15,7 @@
  * .env file for production/deploy
  * configurable API endpoint from .env file
  * removed old challangeMode files and functions
- * removed deprecated css classes
+ * removed unused css classes
  * syntax highlighting for `//SECRET`
  * configured linter
  * configured (untested) continuous integration with Cricle-CI requires repo owner to allow access of app to repo
@@ -23,5 +23,13 @@
  * copy to clipboard is working
  * Service had to iterate all previous instances to reach the desired one, thus no efficiency consequence comes from the new way of extracting and sending in reponse other than small increase in data transferred
  * configured tests for client as well with chromedriver (only server tests before)
+ * found bug in command processing during execution
+ * 
+ * 
+ * 
+ * 
+ * 
+ * 
+ * 
  * 
  * 

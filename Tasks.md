@@ -26,7 +26,7 @@
  * found bug in command processing during execution
  * The number of fetched instances is configurable in meteor.
  * Instances are fetched all at once and become available in the clientside without need of further requests.
- * 
+ * A performance issue was detected (but not fixed) with the library Cytoscape. The page gets slower and slower as new instances are rendered. There might be held references to old graphs preventing the gc from cleaning the old instances.
  * 
  * 
  * 

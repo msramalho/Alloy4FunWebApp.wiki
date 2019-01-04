@@ -34,7 +34,7 @@
  * it is now possible to run a single command (confirmar com Daniel que não era antes)
  * optional update: links do not disappear on model code change, this can be changed back by uncommenting line 42 of EditorInializer (TODO: insert permalink)
  * model executions were not increasing the tree structure (no derived models created)
- * 
+ * getInstances creates a single model derived from the previous one (or "Original")
  * 
  * 
 

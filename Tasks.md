@@ -12,6 +12,7 @@
  * Removed unused images
  * Implemented `/validate` endpoint
  * Validation with visual feedback on line
+ * Despite there being validation, the execution of a bad model fails gracefully, indicating a validation should be done.
  * .env file for production/deploy
  * configurable API endpoint from .env file
  * removed old challangeMode files and functions

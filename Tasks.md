@@ -36,7 +36,7 @@
  * model executions were not increasing the tree structure (no derived models created)
  * getInstances creates a single model derived from the previous one (or "Original")
  * removes sat from instance, given that only unsatisified instances are shareable (previous behaviour)
- * 
+ * getInstances also saves sat if the execution led to a satisfiable model (no counter-examples found for the command) 
  * 
  * 
  * 

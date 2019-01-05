@@ -40,7 +40,7 @@
  * only exposing single Model, instead of all of them...
  * TDD for secret separation from Prof. Alcino's function (found a bug in the regex and updated code a bit)
  * Extensive tests for critical function (to separate public from secret code)
- * 
+ * fixed security bug -> secrets only sent when private link is used
  * 
 
 

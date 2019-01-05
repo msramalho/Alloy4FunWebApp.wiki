@@ -45,6 +45,10 @@
  * even hidden commands are show to user, without loading secret code to frontend
  * getInstances evaluates code with secrets but registers model with secrets hidden (otherwise sharing would reveal secrets)
  * continuous integration
+ * greatly simplified publications (single file and only necessary data)
+ * sharing instances is working with new db schema
+ * 
+ * 
  * 
  * 
  * 

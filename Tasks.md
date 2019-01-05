@@ -41,10 +41,13 @@
  * TDD for secret separation from Prof. Alcino's function (found a bug in the regex and updated code a bit)
  * Extensive tests for critical function (to separate public from secret code)
  * fixed security bug -> secrets only sent when private link is used
+ * model schema now contains "original" for the inception Model which remains the same even after many derivations, so as to conserve the original SECRETs. If a user shares a model a new original is always considered from then on, but the derivationOf property remains because there is no consequence of this except better data for data mining purposes
  * 
  * 
  * 
-
+ * 
+ * 
+ * 
 
 ## Future improvements
  * run and checks both say "Counter-example found" when run should only be "instance found"

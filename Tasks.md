@@ -51,4 +51,4 @@
 
 ## Future improvements
  * run and checks both say "Counter-example found" when run should only be "instance found"
- * 
+ * improve SECRET separation to handle `//SECRET\n//comment\n/*other comment*/assert ...`

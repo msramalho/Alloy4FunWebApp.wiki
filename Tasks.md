@@ -38,8 +38,8 @@
  * removes sat from instance, given that only unsatisified instances are shareable (previous behaviour)
  * getInstances also saves sat if the execution led to a satisfiable model (no counter-examples found for the command) 
  * only exposing single Model, instead of all of them...
- * 
- * 
+ * TDD for secret separation from Prof. Alcino's function (found a bug in the regex and updated code a bit)
+ * Extensive tests for critical function (to separate public from secret code)
  * 
  * 
 

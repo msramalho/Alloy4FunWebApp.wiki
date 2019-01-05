@@ -42,8 +42,8 @@
  * Extensive tests for critical function (to separate public from secret code)
  * fixed security bug -> secrets only sent when private link is used
  * model schema now contains "original" for the inception Model which remains the same even after many derivations, so as to conserve the original SECRETs. If a user shares a model a new original is always considered from then on, but the derivationOf property remains because there is no consequence of this except better data for data mining purposes
- * 
- * 
+ * even hidden commands are show to user, without loading secret code to frontend
+ * getInstances evaluates code with secrets but registers model with secrets hidden (otherwise sharing would reveal secrets)
  * 
  * 
  * 

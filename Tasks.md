@@ -54,3 +54,6 @@
  * improve SECRET separation to handle `//SECRET\n//comment\n/*other comment*/assert ...`
  * continuous deployment
  * fix eslint errors (after deciding which rules to apply)
+ * Did not change the following todos:
+    * `// TODO: Allow choosing between multiple themes.`
+    * `// TODO: This is broken. Must be fixed to permit block folding.`

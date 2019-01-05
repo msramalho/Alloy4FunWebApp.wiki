@@ -61,3 +61,4 @@
  * Did not change the following todos:
     * `// TODO: Allow choosing between multiple themes.`
     * `// TODO: This is broken. Must be fixed to permit block folding.`
+    * `// TODO simular click na parte branca para limpar o checkBox`

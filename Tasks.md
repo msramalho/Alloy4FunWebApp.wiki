@@ -54,6 +54,10 @@
  * improve SECRET separation to handle `//SECRET\n//comment\n/*other comment*/assert ...`
  * continuous deployment
  * fix eslint errors (after deciding which rules to apply)
+ * Scaling ideas:
+    * Defining indexes for mongodb
+    * Check [docker swarm](https://docs.docker.com/engine/swarm/) for horizontal scaling of api service
+    * good server for deployment
  * Did not change the following todos:
     * `// TODO: Allow choosing between multiple themes.`
     * `// TODO: This is broken. Must be fixed to permit block folding.`

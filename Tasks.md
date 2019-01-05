@@ -42,6 +42,8 @@
  * Extensive tests for critical function (to separate public from secret code)
  * fixed security bug -> secrets only sent when private link is used
  * 
+ * 
+ * 
 
 
 ## Future improvements

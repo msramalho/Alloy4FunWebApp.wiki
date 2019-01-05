@@ -47,7 +47,7 @@
  * continuous integration
  * greatly simplified publications (single file and only necessary data)
  * sharing instances is working with new db schema
- * 
+ * HTML cleanup for editor with bootstrap (unnecessary classes and ids, structure, ...)
  * 
  * 
  * 
